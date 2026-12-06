@@ -45,5 +45,14 @@ jobs:
       - run: npm run test:inbox
       - run: node --import tsx tests/provider-handoff.integration.ts
       - run: npm run test:documents
+      - run: npm run test:accounts
+      - run: npm run test:beta
+      - run: npm run test:emails
+      - run: npm run test:issues
+      - run: npm run test:onboarding
+      - run: npm run test:imports
+      - run: npm run test:import-reviews
+      - run: npm run test:reliability
+      - run: npm run test:research-edit
       - run: python3 -m unittest discover -s ../scripts/research -p 'test_*.py'
       - run: npm run build
